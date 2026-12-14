@@ -188,7 +188,8 @@ Keep the backend terminal running.
 Open a second terminal:
 
 ```powershell
-Set-Location "$HOME\OneDrive\Desktop\SupplyDesk\frontend"
+# Open a second PowerShell terminal in the repository root.
+Set-Location .\frontend
 
 npm ci
 npm run dev -- --host 127.0.0.1
