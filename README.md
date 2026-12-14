@@ -9,7 +9,7 @@
 ## Features
 
 - **Inventory management:** Create and search products, filter by category and stock status, paginate results, and update product details.
-- **Stock control:** Record inventory adjustments and maintain a stock movement ledger. Invalid adjustments that would create negative inventory are rejected.
+- **Stock control:** The API supports validated inventory adjustments and records each change in a stock movement ledger. The dashboard displays stock movement history; manual adjustments are currently available through the API rather than a dedicated frontend form. Invalid adjustments that would create negative inventory are rejected.
 - **Dashboard and reports:** Review inventory metrics, low-stock products, recent activity, and weekly stock activity.
 - **Supplier management:** Create, search, update, activate, and deactivate suppliers.
 - **Purchasing workflow:** Create draft purchase orders, place or cancel orders, receive stock in multiple batches, and review receipt history.
