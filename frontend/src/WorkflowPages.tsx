@@ -2204,8 +2204,9 @@ export function WorkflowPages({ view, onDataChanged }: Props) {
         <div>
           <h2>Workspace settings</h2>
           <p>
-            Authentication, user roles, and organization-level settings will be
-            added in a later milestone.
+            Sign-in and role-based access control are implemented. Administrator
+            account provisioning is handled through the backend. Organization-level
+            preferences and a user-management screen are not currently available.
           </p>
         </div>
       </div>
@@ -2217,9 +2218,10 @@ export function WorkflowPages({ view, onDataChanged }: Props) {
         <h3>Local development workspace</h3>
         <p>
           Supplier, inventory, and purchasing operations use the SupplyDesk API
-          and PostgreSQL database. User authentication and access controls are
-          not implemented yet, so this build is intended for local development,
-          not public or multi-user deployment.
+          and PostgreSQL database. Authenticated sessions and server-enforced
+          administrator, manager, and viewer permissions are implemented. This
+          portfolio build is intended for local development and has not been
+          hardened for public production deployment.
         </p>
       </section>
     </section>
