@@ -129,7 +129,7 @@ const pageDetails: Record<View, { title: string; subtitle: string }> = {
   },
   settings: {
     title: "Settings",
-    subtitle: "Manage your workspace preferences and access.",
+    subtitle: "Review authentication status and available workspace capabilities.",
   },
 };
 
