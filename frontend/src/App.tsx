@@ -623,11 +623,11 @@ function App() {
             </div>
 
             <div className="sidebar-profile">
-              <div className="profile-avatar">AD</div>
+              <div className="profile-avatar">SD</div>
 
               <div className="profile-copy">
-                <span className="profile-name">Demo Admin</span>
-                <span className="profile-role">Local demo profile</span>
+                <span className="profile-name">Signed-in user</span>
+                <span className="profile-role">Authenticated session</span>
               </div>
             </div>
           </div>
@@ -688,11 +688,11 @@ function App() {
               <div className="topbar-divider" />
 
               <div className="topbar-user">
-                <div className="profile-avatar">AD</div>
+                <div className="profile-avatar">SD</div>
 
                 <div className="profile-copy">
-                  <span className="profile-name">Demo Admin</span>
-                  <span className="profile-role">Local profile</span>
+                  <span className="profile-name">Signed-in user</span>
+                  <span className="profile-role">Authenticated session</span>
                 </div>
 
                 <ChevronDown size={15} className="user-chevron" />
